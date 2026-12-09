@@ -1,0 +1,622 @@
+
+/* Bendri stiliai */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: #222;
+  text-decoration: none;
+}
+
+.logo span { color: #f97316; }
+
+.header, .admin-header {
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.header-content, .admin-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header { border-bottom-color: #e5e5e5; }
+.header-content { height: 75px; }
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+nav a {
+  color: #444;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+nav a:hover { color: #f97316; }
+
+nav button {
+  background: none;
+  border: none;
+  color: #f97316;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-orange, .approve-ad {
+  background: #f97316;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-orange {
+  padding: 12px 25px;
+  font-weight: 600;
+}
+
+a.btn-orange {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn-orange:hover:not(:disabled) {
+  background: #ea580c;
+}
+
+.btn-orange:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.edit-ad, .delete-ad, .cancel-button {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 9px 14px;
+}
+
+.edit-ad {
+  display: inline-block;
+  color: #222;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.delete-ad {
+  color: #dc2626;
+  border-color: #fecaca;
+  cursor: pointer;
+}
+
+.delete-ad:hover { background: #fef2f2; }
+
+.approve-ad {
+  padding: 9px 14px;
+  border-radius: 4px;
+}
+
+/* Pagrindinis ir paieska */
+
+.hero { padding: 55px 0; }
+.hero h1 { font-size: 32px; margin: 0 0 10px; }
+.hero > p { color: #777; margin-bottom: 30px; }
+
+.search-card {
+  background: white;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: 0 4px 15px #00000008;
+}
+
+.search-card label,
+.register-box label,
+.upload-card label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.search-card label { margin-bottom: 8px; }
+
+.search-card input,
+.search-card select,
+.register-box input {
+  width: 100%;
+  height: 43px;
+  padding: 0 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.search-card input, .search-card select {
+  background: white;
+  color: #222;
+  outline: none;
+}
+
+.search-card input:focus,
+.search-card select:focus {
+  border-color: #f97316;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px 16px;
+  margin-top: 23px;
+}
+
+.search-bottom {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.listings { padding-bottom: 80px; }
+
+.section-title { margin-bottom: 25px; }
+.section-title h2 { font-size: 25px; margin: 0 0 8px; }
+.section-title p { color: #888; margin: 0; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.ad-card {
+  display: block;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 7px;
+  overflow: hidden;
+  color: #222;
+  text-decoration: none;
+}
+
+.ad-card:hover {
+  box-shadow: 0 4px 15px #00000015;
+}
+
+.ad-photo {
+  height: 230px;
+  background: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #999;
+}
+
+.ad-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ad-info { padding: 16px; }
+.ad-info h3 { font-size: 16px; margin: 0 0 12px; }
+.ad-info strong { color: #f97316; font-size: 20px; }
+.ad-info p { font-size: 13px; color: #888; margin-bottom: 0; }
+
+.empty {
+  background: white;
+  text-align: center;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 60px 20px;
+  color: #777;
+}
+
+.empty h3 { color: #222; }
+
+/* Registracija ir prisijungimas */
+
+.register-box {
+  max-width: 460px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.register-box h2 { margin-top: 30px; }
+.register-box p { color: #777; font-size: 14px; }
+.register-box label { margin: 15px 0 7px; }
+.register-box button { width: 100%; margin-top: 25px; }
+
+/* Skelbimo ikelimas ir redagavimas */
+
+.upload-page {
+  width: 90%;
+  max-width: 800px;
+  margin: 40px auto 80px;
+}
+
+.upload-page h1 { font-size: 28px; margin-top: 30px; }
+.upload-page > p { color: #777; margin-bottom: 28px; }
+
+.upload-back {
+  display: block;
+  width: fit-content;
+  margin: 30px 0 24px;
+  color: #777;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.upload-back:hover { color: #f97316; }
+
+.upload-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 7px;
+  padding: 24px;
+  margin-bottom: 28px;
+}
+
+.upload-card h2 { font-size: 18px; margin: 0 0 22px; }
+.upload-card label { margin: 18px 0 8px; }
+
+.upload-card input,
+.upload-card select,
+.upload-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: white;
+  color: #222;
+  font: inherit;
+}
+
+.upload-card p { color: #888; font-size: 13px; }
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 18px;
+}
+
+.upload-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+}
+
+.cancel-button {
+  padding: 12px 25px;
+  border-radius: 5px;
+  color: #222;
+  text-decoration: none;
+}
+
+/* Skelbimo perziura */
+
+.detail-page { padding: 40px 0 60px; }
+
+.detail-page > a {
+  color: #777;
+  text-decoration: none;
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 460px;
+  gap: 30px;
+  margin-top: 25px;
+}
+
+.detail-main-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.detail-thumbnails {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.detail-thumbnails img {
+  width: 90px;
+  height: 70px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.detail-info {
+  background: white;
+  padding: 28px;
+  border: 1px solid #eee;
+  border-radius: 7px;
+}
+
+.detail-info h1 { font-size: 23px; }
+.detail-info h2 { color: #f97316; }
+.detail-info h3 { margin-top: 25px; }
+
+.detail-specs p {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.detail-description {
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+
+.contact-button, .phone-button {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.phone-button {
+  background: white;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Mano skelbimai */
+
+.my-ads { padding: 40px 0 70px; }
+
+.my-ads-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.my-ads-header h1 { font-size: 28px; margin-bottom: 8px; }
+.my-ads-header p { color: #777; }
+
+.my-ads-table {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 7px;
+  overflow-x: auto;
+}
+
+.my-ads-table table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.my-ads-table th, .my-ads-table td {
+  padding: 18px;
+  font-size: 14px;
+}
+
+.my-ads-table th { background: #f7f7f7; }
+.my-ads-table td { border-top: 1px solid #eee; }
+
+.my-ad-name {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.my-ad-name img {
+  width: 75px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.my-ad-name small {
+  display: block;
+  color: #888;
+  margin-top: 6px;
+}
+
+.ad-status {
+  background: #fff3e8;
+  color: #b45309;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* Administratoriaus puslapis */
+
+.admin-header-inner {
+  max-width: 1000px;
+  margin: auto;
+  padding: 18px 20px;
+  gap: 25px;
+}
+
+.admin-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.admin-nav a, .admin-nav button {
+  color: #555;
+  text-decoration: none;
+  background: none;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.admin-nav .admin-nav-active,
+.admin-nav a:hover,
+.admin-nav button:hover {
+  color: #f97316;
+}
+
+.admin-header .btn-orange { white-space: nowrap; }
+
+.admin-page.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 35px 20px 65px;
+}
+
+.admin-page h1 {
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.admin-page > p { color: #888; font-size: 14px; }
+
+.admin-page h2 {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 35px 0 18px;
+}
+
+.admin-page .my-ads-table {
+  border-color: #eaeaea;
+  border-radius: 5px;
+}
+
+.admin-page .my-ads-table table { min-width: 750px; }
+
+.admin-page .my-ads-table th {
+  background: #f2f2f2;
+  color: #333;
+  padding: 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-page .my-ads-table td {
+  padding: 14px;
+  font-size: 13px;
+}
+
+.admin-page .my-ads-table td strong { font-weight: 500; }
+
+.admin-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 3px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.admin-status-active {
+  background: #e8f7ed;
+  color: #25834b;
+}
+
+.admin-status-pending {
+  background: #fff3e3;
+  color: #b97727;
+}
+
+.admin-status-blocked {
+  background: #fce8e8;
+  color: #bd3030;
+}
+
+.admin-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-page .edit-ad, .admin-page .delete-ad {
+  margin: 0;
+  background: white;
+  border-radius: 4px;
+  padding: 7px 11px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.admin-page .edit-ad {
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.admin-page .delete-ad {
+  color: #c62828;
+  border: 1px solid #f1cccc;
+}
+
+.admin-page .approve-ad {
+  padding: 8px 11px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.admin-footer {
+  background: white;
+  border-top: 1px solid #eee;
+}
+
+.admin-footer-inner {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  color: #999;
+  font-size: 12px;
+}
+
+/* Mazesni ekranai */
+
+@media (max-width: 900px) {
+  .filters, .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detail-layout { grid-template-columns: 1fr; }
+  .admin-header-inner { flex-wrap: wrap; }
+  .admin-nav { flex-wrap: wrap; gap: 15px; }
+}
+
+@media (max-width: 600px) {
+  nav { display: none; }
+  .header-content { gap: 12px; }
+  .hero { padding: 30px 0; }
+  .hero h1 { font-size: 26px; }
+
+  .filters, .cards, .upload-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-card { padding: 18px; }
+
+  .my-ads-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .my-ads-table table { min-width: 650px; }
+  .admin-footer-inner { flex-direction: column; gap: 10px; }
+}
